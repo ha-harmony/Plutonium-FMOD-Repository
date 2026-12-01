@@ -121,7 +121,7 @@
 	<object class="MixerBusFader" id="{0bc6469b-92b7-4931-94f4-ed71f57a4d2b}" />
 	<object class="SingleSound" id="{76973458-d0d7-4d08-80c4-b909301a108e}">
 		<property name="startOffset">
-			<value>2.5</value>
+			<value>1.5</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{63184f6d-5bff-4566-a168-3d9a6e2b231e}</destination>
@@ -129,7 +129,10 @@
 	</object>
 	<object class="SingleSound" id="{9ffdcec4-d25c-466c-9a79-214e8aa438f9}">
 		<property name="startOffset">
-			<value>50.5</value>
+			<value>48</value>
+		</property>
+		<property name="volume">
+			<value>3</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{aa7bf101-8e80-4d76-bb7d-d4f1c69afdea}</destination>
@@ -137,7 +140,7 @@
 	</object>
 	<object class="SingleSound" id="{3ff1fc38-f49e-4710-ba0b-c1557338ad3f}">
 		<property name="startOffset">
-			<value>84.5</value>
+			<value>84</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{1ca496f9-7372-445e-acf2-6814c7b9fdeb}</destination>
