@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Bank" id="{9f763eab-03e8-4709-958d-bab67fe61dd3}">
 		<property name="name">
-			<value>Master</value>
+			<value>master</value>
 		</property>
 		<property name="isMasterBank">
 			<value>true</value>
