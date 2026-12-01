@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="EventFolder" id="{92995a6f-9821-4a79-8de4-7ff3e6b3d4c4}">
 		<property name="name">
-			<value>Characters</value>
+			<value>character_sfx</value>
 		</property>
 		<relationship name="folder">
 			<destination>{8b0b950c-881e-40e1-bf93-09394e7880db}</destination>
