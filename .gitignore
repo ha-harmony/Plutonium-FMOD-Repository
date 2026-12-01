@@ -68,3 +68,4 @@ fmod_editor.log
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 Assets/.DS_Store
 .DS_Store
+/plutonium project/.cache
