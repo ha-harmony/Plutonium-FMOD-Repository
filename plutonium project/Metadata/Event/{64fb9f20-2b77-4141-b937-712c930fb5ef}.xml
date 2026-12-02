@@ -57,7 +57,7 @@
 	<object class="MarkerTrack" id="{a4e06e4b-225e-46ac-a07a-f9cb9a742804}" />
 	<object class="GroupTrack" id="{198494ee-5e01-44c7-a7fb-dcd9e8b11ab3}">
 		<relationship name="modules">
-			<destination>{8552f7c5-d359-4e24-85ab-3716b2ad341f}</destination>
+			<destination>{5766aa3b-2fb4-4049-9396-d8513142aa12}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{f9af0e5a-9103-49fe-ba3e-59cbff593bba}</destination>
@@ -65,7 +65,7 @@
 	</object>
 	<object class="Timeline" id="{e6d5d673-a154-47ad-9945-d60fc4e419c6}">
 		<relationship name="modules">
-			<destination>{8552f7c5-d359-4e24-85ab-3716b2ad341f}</destination>
+			<destination>{5766aa3b-2fb4-4049-9396-d8513142aa12}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{8bc3893f-073b-4e86-b117-8ad6af305441}">
@@ -85,20 +85,20 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{09c1a884-c367-43e4-b520-397f3f68b51f}" />
-	<object class="MultiSound" id="{8552f7c5-d359-4e24-85ab-3716b2ad341f}">
+	<object class="MultiSound" id="{5766aa3b-2fb4-4049-9396-d8513142aa12}">
 		<property name="length">
-			<value>0.49999999999999889</value>
-		</property>
-		<property name="startOffset">
-			<value>25</value>
+			<value>0.375</value>
 		</property>
 		<relationship name="sounds">
-			<destination>{76973458-d0d7-4d08-80c4-b909301a108e}</destination>
-			<destination>{9ffdcec4-d25c-466c-9a79-214e8aa438f9}</destination>
-			<destination>{3ff1fc38-f49e-4710-ba0b-c1557338ad3f}</destination>
+			<destination>{521b9777-5f3a-4caf-8c61-74af3e116741}</destination>
+			<destination>{57f7df56-1790-49ff-becd-40e415f04c66}</destination>
+			<destination>{09565d77-eeb5-407f-be4a-ab74796ed5df}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{f9af0e5a-9103-49fe-ba3e-59cbff593bba}">
+		<property name="volume">
+			<value>1.5</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -119,7 +119,7 @@
 	</object>
 	<object class="MixerBusPanner" id="{3a0c146b-6321-41cd-949b-c5a4f4fc67ea}" />
 	<object class="MixerBusFader" id="{0bc6469b-92b7-4931-94f4-ed71f57a4d2b}" />
-	<object class="SingleSound" id="{76973458-d0d7-4d08-80c4-b909301a108e}">
+	<object class="SingleSound" id="{521b9777-5f3a-4caf-8c61-74af3e116741}">
 		<property name="startOffset">
 			<value>1.5</value>
 		</property>
@@ -127,9 +127,9 @@
 			<destination>{63184f6d-5bff-4566-a168-3d9a6e2b231e}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{9ffdcec4-d25c-466c-9a79-214e8aa438f9}">
+	<object class="SingleSound" id="{57f7df56-1790-49ff-becd-40e415f04c66}">
 		<property name="startOffset">
-			<value>48</value>
+			<value>49.5</value>
 		</property>
 		<property name="volume">
 			<value>3</value>
@@ -138,7 +138,7 @@
 			<destination>{aa7bf101-8e80-4d76-bb7d-d4f1c69afdea}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{3ff1fc38-f49e-4710-ba0b-c1557338ad3f}">
+	<object class="SingleSound" id="{09565d77-eeb5-407f-be4a-ab74796ed5df}">
 		<property name="startOffset">
 			<value>84</value>
 		</property>
