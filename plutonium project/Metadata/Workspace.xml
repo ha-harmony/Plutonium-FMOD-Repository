@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Workspace" id="{caf814c5-935e-4c02-9db0-62068bbae3f7}">
+		<property name="builtBanksOutputDirectory">
+			<value>../../Plutonium/Assets/Audio/FMOD</value>
+		</property>
 		<relationship name="masterEventFolder">
 			<destination>{8b0b950c-881e-40e1-bf93-09394e7880db}</destination>
 		</relationship>
