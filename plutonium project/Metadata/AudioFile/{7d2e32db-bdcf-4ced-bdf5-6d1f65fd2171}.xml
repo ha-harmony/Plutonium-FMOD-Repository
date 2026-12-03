@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{7d2e32db-bdcf-4ced-bdf5-6d1f65fd2171}">
+		<property name="assetPath">
+			<value>Menu Confirm!.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>96</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.625</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b8fb80ca-d5ca-46e6-8fa7-5e8c5e46843b}</destination>
+		</relationship>
+	</object>
+</objects>
