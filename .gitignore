@@ -72,7 +72,5 @@ Assets/.DS_Store
 # FMOD Studio cache
 /plutonium project/.cache
 **/.cache
-plutonium project/.unsaved/Metadata/Event/{64fb9f20-2b77-4141-b937-712c930fb5ef}.xml
-plutonium project/.unsaved/Metadata/Event/{64fb9f20-2b77-4141-b937-712c930fb5ef}.xml
-plutonium project/.unsaved/Metadata/Event/{64fb9f20-2b77-4141-b937-712c930fb5ef}.xml
-plutonium project/.unsaved/metadataFileMapping.data
+/plutonium project/.unsaved
+**/.unsaved
