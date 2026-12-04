@@ -72,3 +72,4 @@ Assets/.DS_Store
 # FMOD Studio cache
 /plutonium project/.cache
 **/.cache
+/plutonium project/.unsaved
