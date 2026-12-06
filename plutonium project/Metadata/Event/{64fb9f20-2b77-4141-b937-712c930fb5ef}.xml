@@ -68,6 +68,9 @@
 		</relationship>
 	</object>
 	<object class="GroupTrack" id="{7dd31eca-0551-4a62-99e9-b6933b64932a}">
+		<relationship name="modules">
+			<destination>{d121fbaa-cffe-4ce9-a16e-79243bc9cc32}</destination>
+		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{3d04c8f2-9bfd-4abb-b03d-b587deadd5ca}</destination>
 		</relationship>
@@ -75,6 +78,7 @@
 	<object class="Timeline" id="{e6d5d673-a154-47ad-9945-d60fc4e419c6}">
 		<relationship name="modules">
 			<destination>{5766aa3b-2fb4-4049-9396-d8513142aa12}</destination>
+			<destination>{d121fbaa-cffe-4ce9-a16e-79243bc9cc32}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{8bc3893f-073b-4e86-b117-8ad6af305441}">
@@ -98,6 +102,9 @@
 	</object>
 	<object class="MixerBusPanner" id="{09c1a884-c367-43e4-b520-397f3f68b51f}" />
 	<object class="MultiSound" id="{5766aa3b-2fb4-4049-9396-d8513142aa12}">
+		<property name="start">
+			<value>0.1640625</value>
+		</property>
 		<property name="length">
 			<value>0.4375</value>
 		</property>
@@ -122,6 +129,17 @@
 		</relationship>
 		<relationship name="output">
 			<destination>{8bc3893f-073b-4e86-b117-8ad6af305441}</destination>
+		</relationship>
+	</object>
+	<object class="MultiSound" id="{d121fbaa-cffe-4ce9-a16e-79243bc9cc32}">
+		<property name="length">
+			<value>0.8125</value>
+		</property>
+		<property name="pitch">
+			<value>-3.20000005</value>
+		</property>
+		<relationship name="sounds">
+			<destination>{fef742a9-a974-449b-8a05-e4e1076b7caa}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{3d04c8f2-9bfd-4abb-b03d-b587deadd5ca}">
@@ -184,6 +202,14 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{64b2334b-30c2-4def-9233-8cc788035985}" />
+	<object class="SingleSound" id="{fef742a9-a974-449b-8a05-e4e1076b7caa}">
+		<property name="pitch">
+			<value>0.5</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{37c62d2f-bab0-4b00-a17b-46fb2909bb54}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusEffectChain" id="{80fb231a-2e03-4ca2-b2e2-457ddc624534}">
 		<relationship name="effects">
 			<destination>{d4ca66f0-fed3-4e76-b0a7-b36bc27302ee}</destination>
