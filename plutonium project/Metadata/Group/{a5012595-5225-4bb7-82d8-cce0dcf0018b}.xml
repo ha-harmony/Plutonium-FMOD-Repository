@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{a5012595-5225-4bb7-82d8-cce0dcf0018b}">
+		<property name="name">
+			<value>Parry</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{77bd8420-8f11-4825-b7dc-f1debcaae3dc}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{cceea01f-e8b8-4ec7-814f-93554a47fc5c}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{0aab96d2-7787-4f41-8342-b7253d5e244d}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{77bd8420-8f11-4825-b7dc-f1debcaae3dc}">
+		<relationship name="effects">
+			<destination>{6e719d5c-bd8c-487d-aa2d-1f5a8edee4e3}</destination>
+			<destination>{326438dd-db30-4e7c-8529-e3d36bc5105e}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{cceea01f-e8b8-4ec7-814f-93554a47fc5c}" />
+	<object class="MixerBusFader" id="{6e719d5c-bd8c-487d-aa2d-1f5a8edee4e3}" />
+	<object class="LimiterEffect" id="{326438dd-db30-4e7c-8529-e3d36bc5105e}">
+		<property name="ceiling">
+			<value>-3</value>
+		</property>
+	</object>
+</objects>

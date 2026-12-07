@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{08562413-5d46-4015-848b-71cda23809d8}">
+		<property name="color">
+			<value>Blue Light 2</value>
+		</property>
 		<property name="name">
 			<value>frog_parry</value>
 		</property>
@@ -49,6 +52,9 @@
 		</relationship>
 	</object>
 	<object class="MixerInput" id="{2930851a-c105-446e-b897-e3aeeeb381e4}">
+		<property name="color">
+			<value>Blue Light 2</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{549deae8-a8fa-42c3-8cc0-3d8f95190544}</destination>
 		</relationship>
@@ -56,7 +62,7 @@
 			<destination>{e5fc6655-416c-41a5-bcb7-297b358ffdaf}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{0aab96d2-7787-4f41-8342-b7253d5e244d}</destination>
+			<destination>{a5012595-5225-4bb7-82d8-cce0dcf0018b}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{ad5d2e04-500a-4c3d-a7db-4718cc57d7ee}" />
