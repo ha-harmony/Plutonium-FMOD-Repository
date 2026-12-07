@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{ca32f97f-bd20-4f0a-9b40-497c56826767}">
+		<property name="assetPath">
+			<value>swamp.ogg</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>99.999977324263043</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b8fb80ca-d5ca-46e6-8fa7-5e8c5e46843b}</destination>
+		</relationship>
+	</object>
+</objects>
