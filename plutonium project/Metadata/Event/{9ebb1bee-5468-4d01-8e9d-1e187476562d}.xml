@@ -96,6 +96,7 @@
 	<object class="MixerBusEffectChain" id="{b750b095-8f5e-4f34-ae78-15ddfe8ea1d3}">
 		<relationship name="effects">
 			<destination>{afb0cd27-af9e-46bb-927f-554f16f6b3dc}</destination>
+			<destination>{57ecda63-da92-4a49-a331-95f83df1774f}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{e280dcc9-3bb3-4a73-82ca-655e48e27000}" />
@@ -111,6 +112,7 @@
 	</object>
 	<object class="MixerBusFader" id="{3a3d1bb6-73ae-4050-88ff-a7dadf1e1082}" />
 	<object class="MixerBusFader" id="{afb0cd27-af9e-46bb-927f-554f16f6b3dc}" />
+	<object class="SFXReverbEffect" id="{57ecda63-da92-4a49-a331-95f83df1774f}" />
 	<object class="SingleSound" id="{161c8f07-c2d3-4215-819d-acd7407f33fb}">
 		<property name="pitch">
 			<value>2</value>

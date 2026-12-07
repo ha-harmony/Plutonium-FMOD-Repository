@@ -78,6 +78,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{d15210db-2753-4732-a985-f97ca3c06e85}">
+		<property name="volume">
+			<value>1</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{7b418195-9b8e-4610-9051-8d68df23f2a8}</destination>
 		</relationship>
@@ -102,6 +105,7 @@
 	<object class="MixerBusEffectChain" id="{7b418195-9b8e-4610-9051-8d68df23f2a8}">
 		<relationship name="effects">
 			<destination>{029db72b-e190-4b05-99ca-b5c0aacb45d9}</destination>
+			<destination>{50568550-4c86-4b28-9b28-d02683996e98}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{1c8f05f1-3d43-4fd6-b5ac-0c12ecfc2300}" />
@@ -112,6 +116,11 @@
 	</object>
 	<object class="MixerBusFader" id="{20ad073f-52bd-448e-b3f1-1817f8a5b72c}" />
 	<object class="MixerBusFader" id="{029db72b-e190-4b05-99ca-b5c0aacb45d9}" />
+	<object class="DistortionEffect" id="{50568550-4c86-4b28-9b28-d02683996e98}">
+		<property name="level">
+			<value>0.349999994</value>
+		</property>
+	</object>
 	<object class="SingleSound" id="{acc962eb-5cd7-4789-be8f-4c13b683e60e}">
 		<relationship name="audioFile">
 			<destination>{545518f2-3387-4b01-884d-4dc3df651db2}</destination>
