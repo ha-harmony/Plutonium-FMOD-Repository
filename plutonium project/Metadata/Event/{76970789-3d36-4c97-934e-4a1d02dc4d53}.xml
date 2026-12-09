@@ -56,7 +56,11 @@
 			<destination>{0aab96d2-7787-4f41-8342-b7253d5e244d}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{1b87bd59-51aa-4eb4-aacc-9f8d180bff57}" />
+	<object class="EventAutomatableProperties" id="{1b87bd59-51aa-4eb4-aacc-9f8d180bff57}">
+		<property name="isPersistent">
+			<value>true</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{a9684802-124b-49af-8561-3806593eae79}" />
 	<object class="GroupTrack" id="{8d15f3d5-e581-420a-97ee-fc80a8689b39}">
 		<relationship name="modules">
