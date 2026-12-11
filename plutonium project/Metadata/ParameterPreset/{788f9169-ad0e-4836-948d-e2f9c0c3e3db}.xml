@@ -16,7 +16,7 @@
 			<value>2</value>
 		</property>
 		<property name="maximum">
-			<value>5</value>
+			<value>6</value>
 		</property>
 		<property name="enumerationLabels">
 			<value>none</value>
@@ -24,6 +24,7 @@
 			<value>axolotl</value>
 			<value>frog</value>
 			<value>menu</value>
+			<value>toad</value>
 		</property>
 		<property name="initialValue">
 			<value>0</value>
