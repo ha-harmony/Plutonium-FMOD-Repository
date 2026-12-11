@@ -101,7 +101,7 @@
 	<object class="MixerBusPanner" id="{f3f08eab-e777-4617-b78e-56a8563fe903}" />
 	<object class="SingleSound" id="{fbbb2ec8-c4ff-4336-9b0d-af61ea8f3408}">
 		<property name="startOffset">
-			<value>2</value>
+			<value>1</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{9d9ec192-c2d4-4fba-a758-b4c5e1eb8e0d}</destination>
