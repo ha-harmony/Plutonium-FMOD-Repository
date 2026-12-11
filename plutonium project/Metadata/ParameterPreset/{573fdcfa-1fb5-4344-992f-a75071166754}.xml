@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{573fdcfa-1fb5-4344-992f-a75071166754}">
+		<property name="name">
+			<value>menu_toad</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a724374f-1e30-4143-9972-c3f6556faec6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{278cf0d2-710a-4c2d-aaae-49cb0e4434ba}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{278cf0d2-710a-4c2d-aaae-49cb0e4434ba}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{5633fb98-8e4e-4c5c-84f3-df6b1ff10d5d}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{5633fb98-8e4e-4c5c-84f3-df6b1ff10d5d}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>2</value>
+		</property>
+	</object>
+</objects>

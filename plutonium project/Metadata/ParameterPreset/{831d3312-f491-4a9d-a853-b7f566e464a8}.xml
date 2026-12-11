@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{831d3312-f491-4a9d-a853-b7f566e464a8}">
+		<property name="name">
+			<value>menu_axolotl</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a724374f-1e30-4143-9972-c3f6556faec6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{a7071404-aa2f-4201-8058-8ab64792315f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{a7071404-aa2f-4201-8058-8ab64792315f}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{a77cb699-17b8-4724-aca3-12e368f36e65}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{a77cb699-17b8-4724-aca3-12e368f36e65}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>2</value>
+		</property>
+	</object>
+</objects>
