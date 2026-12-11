@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{705b460d-b671-4f9b-a84c-b11465da5afb}">
+		<property name="name">
+			<value>Lana</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a724374f-1e30-4143-9972-c3f6556faec6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{c673e4e7-1508-4e29-8ae6-bd8ac8378fc4}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{c673e4e7-1508-4e29-8ae6-bd8ac8378fc4}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{80c6ad6e-f91f-439e-99e3-5d4609a2a90b}">
+		<property name="assetPath">
+			<value>chef layer.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>70</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b8fb80ca-d5ca-46e6-8fa7-5e8c5e46843b}</destination>
+		</relationship>
+	</object>
+</objects>

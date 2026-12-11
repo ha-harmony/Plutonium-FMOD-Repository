@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{3ef8a84a-1f8d-44b6-b358-77953c078253}">
+		<property name="name">
+			<value>Chef</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a724374f-1e30-4143-9972-c3f6556faec6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{9e1514d2-e589-45ef-bf2d-358adc8ada24}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{9e1514d2-e589-45ef-bf2d-358adc8ada24}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
