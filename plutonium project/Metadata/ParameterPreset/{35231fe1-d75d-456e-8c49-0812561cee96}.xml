@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{35231fe1-d75d-456e-8c49-0812561cee96}">
+		<property name="name">
+			<value>Explosion</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a724374f-1e30-4143-9972-c3f6556faec6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{212cb108-e1bb-4694-8317-ae051bcb9951}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{212cb108-e1bb-4694-8317-ae051bcb9951}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
