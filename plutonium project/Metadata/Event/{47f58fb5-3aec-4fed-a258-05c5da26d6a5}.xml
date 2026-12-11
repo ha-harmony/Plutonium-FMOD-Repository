@@ -5,7 +5,7 @@
 			<value>bubble_exit</value>
 		</property>
 		<property name="outputFormat">
-			<value>0</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{8d9fe241-5da9-4e04-8073-a601e496a78e}</destination>
@@ -99,7 +99,16 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{df6b84dc-9c83-4311-86e6-a1eb034c1731}" />
-	<object class="MultiSound" id="{be4e3b35-7132-4776-bc49-b035d4a72552}" />
+	<object class="MultiSound" id="{be4e3b35-7132-4776-bc49-b035d4a72552}">
+		<relationship name="sounds">
+			<destination>{b0f50bdb-d3cc-48aa-81f7-759855ef528c}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusFader" id="{1a383e4b-51f0-4e35-a897-b84395dc187f}" />
 	<object class="MixerBusFader" id="{8d2a8923-117f-450f-9ca3-ed7bbb2e9bd3}" />
+	<object class="SingleSound" id="{b0f50bdb-d3cc-48aa-81f7-759855ef528c}">
+		<relationship name="audioFile">
+			<destination>{589c8c62-ed9c-42ba-afb4-05f404f4948c}</destination>
+		</relationship>
+	</object>
 </objects>
