@@ -191,6 +191,7 @@
 			<destination>{23c25350-a27c-4801-b148-56de559b0cf7}</destination>
 			<destination>{9d98afe4-bbba-4fc2-a052-dec14078d803}</destination>
 			<destination>{34aaf3c8-0fc6-44b3-8c0a-662716e769de}</destination>
+			<destination>{eb959e5f-f8c7-4d49-9fb1-9805d8bd95ca}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{69f9bee5-cf18-48b4-b829-666fa57a02d3}">
@@ -831,7 +832,7 @@
 			<value>0</value>
 		</property>
 		<property name="length">
-			<value>8.2787421874999989</value>
+			<value>8</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{b3a4f2e7-f017-42f0-b93f-a4ef1094119f}</destination>
@@ -1023,6 +1024,26 @@
 		</relationship>
 		<relationship name="triggerConditions">
 			<destination>{400f682c-7f50-4b52-9c7b-ee7cecfc67f9}</destination>
+		</relationship>
+	</object>
+	<object class="TransitionRegion" id="{eb959e5f-f8c7-4d49-9fb1-9805d8bd95ca}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="length">
+			<value>8</value>
+		</property>
+		<relationship name="timeline">
+			<destination>{b3a4f2e7-f017-42f0-b93f-a4ef1094119f}</destination>
+		</relationship>
+		<relationship name="markerTrack">
+			<destination>{70c9a37c-13c6-49de-95fe-7332cc4f7c9b}</destination>
+		</relationship>
+		<relationship name="destination">
+			<destination>{bc3da529-d13d-43b4-a7e2-f2383fac7fcf}</destination>
+		</relationship>
+		<relationship name="triggerConditions">
+			<destination>{db98c429-f276-4a10-80a0-e82da8157038}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{677f1926-45f7-491a-89ea-21b0753b416c}">
@@ -1312,6 +1333,17 @@
 		</relationship>
 	</object>
 	<object class="ParameterCondition" id="{400f682c-7f50-4b52-9c7b-ee7cecfc67f9}">
+		<property name="minimum">
+			<value>4</value>
+		</property>
+		<property name="maximum">
+			<value>4</value>
+		</property>
+		<relationship name="parameter">
+			<destination>{cf42c971-30d7-4c8c-80ed-803b0ab3cbc6}</destination>
+		</relationship>
+	</object>
+	<object class="ParameterCondition" id="{db98c429-f276-4a10-80a0-e82da8157038}">
 		<property name="minimum">
 			<value>4</value>
 		</property>
