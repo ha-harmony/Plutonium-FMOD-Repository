@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{6b292890-dd5c-4299-aff2-8c13168a9516}">
+		<property name="name">
+			<value>menu_frog</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a724374f-1e30-4143-9972-c3f6556faec6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{731cd2ff-eaf5-4279-b94f-8d308ca3c23f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{731cd2ff-eaf5-4279-b94f-8d308ca3c23f}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

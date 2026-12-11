@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{632f9140-8504-4b80-872b-d80e374d2ba2}">
+		<property name="name">
+			<value>menu_perc</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a724374f-1e30-4143-9972-c3f6556faec6}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{a1fe3686-0d83-4372-a85c-bf51dc77ea0a}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{a1fe3686-0d83-4372-a85c-bf51dc77ea0a}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{5414d2f1-c7ab-462f-a658-423e68be411a}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{5414d2f1-c7ab-462f-a658-423e68be411a}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>1.1000000238418579</value>
+		</property>
+	</object>
+</objects>
