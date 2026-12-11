@@ -24,7 +24,7 @@
 			<value>cursorPosition</value>
 		</property>
 		<property name="speedAscending">
-			<value>2</value>
+			<value>4</value>
 		</property>
 	</object>
 </objects>
