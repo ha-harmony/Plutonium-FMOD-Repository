@@ -15,6 +15,9 @@
 		<property name="initialValue">
 			<value>0</value>
 		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
 		<relationship name="modulators">
 			<destination>{5414d2f1-c7ab-462f-a658-423e68be411a}</destination>
 		</relationship>
